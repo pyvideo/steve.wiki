@@ -21,3 +21,10 @@ This wiki page mulls over that problem domain.
 ## Architecture
 
 FIXME: work through this
+
+## Scrapers
+
+* YouTube playlist
+* YouTube user
+* YouTube channel
+* others?
